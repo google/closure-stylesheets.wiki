@@ -10,6 +10,7 @@ Loops will be defined with the new @-rule “@for”. The syntax will conceptual
 for_loop : “@for” <DOLLAR> IDENTIFIER “from” (IDENTIFIER | NUMBER) “to” (IDENTIFIER | NUMBER) [ “step” (IDENTIFIER | NUMBER) ] ruleblock;
 
 ruleblock : ‘{‘ S\* block ‘}’ | ‘;’
+```
 
 ### Evaluation
 
