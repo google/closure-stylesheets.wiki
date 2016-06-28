@@ -1,8 +1,8 @@
 # Loops in Closure Stylesheets
 
-## Detailed Design {#detailed-design}
+## Detailed Design
 
-### Definition {#definition}
+### Definition
 
 Loops will be defined with the new @-rule “@for”. The syntax will conceptually be as follows:
 
