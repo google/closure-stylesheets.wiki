@@ -4,7 +4,7 @@ In order to build Closure Stylesheets from source, you need to have the
 following tools installed:
 
   * [Git](http://git-scm.com/)
-  * [Apache Ant](http://ant.apache.org/)
+  * [Apache Maven](http://maven.apache.org/)
 
 # Steps
 
@@ -14,20 +14,22 @@ build Closure Stylesheets with the following commands:
 ```
 git clone https://code.google.com/p/closure-stylesheets/
 cd closure-stylesheets
-ant
+mvn compile assembly:single
 ```
 
-The compiled jar file will be available at `build/closure-stylesheets.jar`.
+This will produce a runnable jar file at `target/closure-stylesheets-21060712-SNAPSHOT-jar-with-dependencies.jar`.
 
 It is also a good idea to run all of the tests with the following command:
 
 ```
-ant test
+mvn test
 ```
 
 All tests should pass.
 
 # Eclipse
+
+**Note: The Eclipse instructions are out of date since the switch to Maven.**
 
 Closure Stylesheets has `.project` and `.classpath` files that contain the
 appropriate metadata to seamlessly import the source tree as a Java project in
