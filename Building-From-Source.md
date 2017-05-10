@@ -12,7 +12,7 @@ Once you have all of the above tools available from the command line, you can
 build Closure Stylesheets with the following commands:
 
 ```
-git clone https://code.google.com/p/closure-stylesheets/
+git clone https://github.com/google/closure-stylesheets/
 cd closure-stylesheets
 mvn compile assembly:single
 ```
